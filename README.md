@@ -1,3 +1,5 @@
+<a href="https://figpond.pages.dev/"><img src="https://figpond.pages.dev/figpond-touch-icon.png" width="84" height="84" alt="FigPond"></a>
+
 # MojiRail by FigPond
 
 MojiRail (formerly Caption Studio) is a free Windows desktop subtitle editor. Visit the [official website](https://figpond.pages.dev/en) or get the installer from [Releases](https://github.com/caption-studio-support/support/releases). For questions, bug reports, and feature requests, use [Discussions](https://github.com/caption-studio-support/support/discussions).

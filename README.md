@@ -1,7 +1,7 @@
-# Caption Studio
+# MojiRail by FigPond
 
-Free Windows desktop subtitle editor. Get the installer from [Releases](https://github.com/caption-studio-support/support/releases). For questions, bug reports, and feature requests, use [Discussions](https://github.com/caption-studio-support/support/discussions).
+MojiRail (formerly Caption Studio) is a free Windows desktop subtitle editor. Visit the [official website](https://figpond.pages.dev/en) or get the installer from [Releases](https://github.com/caption-studio-support/support/releases). For questions, bug reports, and feature requests, use [Discussions](https://github.com/caption-studio-support/support/discussions).
 
-Windows向けの無料字幕編集アプリです。インストーラーは [Releases](https://github.com/caption-studio-support/support/releases)、使い方の質問・不具合報告・機能リクエストは [Discussions](https://github.com/caption-studio-support/support/discussions) をご利用ください。
+MojiRail（旧称 Caption Studio）は、FigPondが開発するWindows向けの無料字幕編集アプリです。[公式サイト](https://figpond.pages.dev/)と[配布ページ](https://github.com/caption-studio-support/support/releases)からダウンロードできます。使い方の質問・不具合報告・機能リクエストは[Discussions](https://github.com/caption-studio-support/support/discussions)へ。
 
 This repository contains support information and release downloads, not application source code. / このリポジトリはサポート情報と配布ファイル用です。
